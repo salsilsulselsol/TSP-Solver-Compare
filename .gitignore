@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.gif
+frames/
+.env
+.DS_Store
+*.swp
+*.bak
+.idea/
+.vscode/
